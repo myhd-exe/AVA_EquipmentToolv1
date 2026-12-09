@@ -1,0 +1,88 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="500" d:DesignHeight="400"
+        x:Class="AVA_EquipmentToolv1.Views.EffectRemove"
+        Width="500"
+        Height="400"
+        Title="EffectRemove"
+        SizeToContent="Manual"
+        Background="black"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen"
+        WindowState="Normal">
+    
+    <Grid ShowGridLines="False">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="20"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="30"/>
+            <ColumnDefinition Width="260"/>
+            <ColumnDefinition Width="30"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="20"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="20"/>
+            <RowDefinition Height="200"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="32"/>
+            <RowDefinition Height="20"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Header -->
+        <Grid Grid.Row="1" Grid.Column="2" ColumnSpan="3">
+            <Image Source="../Assets/effekteentfernen.png" Stretch="Fill"/>
+        </Grid>
+        <!-- Fenster -->
+        <Border
+            Grid.Row="3" 
+            Grid.Column="3" 
+            CornerRadius="4"
+            BorderThickness="2"
+            BorderBrush="Gray"/>
+        <Grid Grid.Row="3" Grid.Column="3" ShowGridLines="True">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="50" />
+                <RowDefinition Height="18"/>
+                <RowDefinition Height="32"/>
+                <RowDefinition Height="90"/>
+                <RowDefinition Height="10"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition Width="200"/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            
+            <TextBlock 
+                Grid.Row="0"
+                Grid.Column="1"
+                Text="Welchen Effekt löschen?"
+                Foreground="White"
+                TextAlignment="Center"
+                HorizontalAlignment="Center"
+                VerticalAlignment="Center"/>
+            <!-- Auswahl des Effekts-->
+            <ComboBox Grid.Row="2" Grid.Column="1"
+                      Width="200"
+                      Height="26"
+                      MinWidth="0"
+                      MinHeight="0"
+                      Padding="5,0"
+                      HorizontalAlignment="Left"
+                      VerticalAlignment="Center"
+                      SelectedIndex="0">
+
+                <ComboBoxItem Content="-" />
+            </ComboBox>
+            <!-- Beschreibung des Ausgewählten Effekts-->
+                
+        </Grid>
+        
+        
+    </Grid>
+</Window>

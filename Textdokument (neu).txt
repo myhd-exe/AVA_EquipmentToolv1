@@ -1,0 +1,16 @@
+        <TextBlock Grid.Column="1" Grid.Row="2" Text="Ausrüstung" VerticalAlignment="Center" Foreground="Black"/>
+        <ComboBox Grid.Column="2" Grid.Row="2" HorizontalAlignment="Stretch">
+            <ComboBoxItem Content="Accessoire 1"/>
+            <ComboBoxItem Content="Accessoire 2"/>
+            <ComboBoxItem Content="Necklace"/>
+        </ComboBox>
+        <TextBlock Grid.Column="1" Grid.Row="4" Text="Name" VerticalAlignment="Center" Foreground="Black"/>
+        <TextBox x:Name="ItemName" Grid.Column="2" Grid.Row="4" PlaceholderText="Bitte eintragen"/>
+        <!-- Element1 Wahl-->
+        <TextBlock Grid.Column="1" Grid.Row="6" Text="Element 1" VerticalAlignment="Center" Foreground="Black"/>
+        <ComboBox Grid.Column="2" Grid.Row="6" HorizontalAlignment="Stretch">
+            <ComboBoxItem Content="Blut"/>
+            <ComboBoxItem Content="Knochen"/>
+            <ComboBoxItem Content="Asche"/>
+            <ComboBoxItem Content="Fäulnis"/>
+        </ComboBox>

@@ -1,0 +1,90 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:AVA_EquipmentToolv1"
+             x:Class="AVA_EquipmentToolv1.App"
+             RequestedThemeVariant="Default">
+
+    <Application.DataTemplates>
+        <local:ViewLocator />
+    </Application.DataTemplates>
+
+    <Application.Styles>
+        <FluentTheme />
+
+        <StyleInclude
+            Source="avares://Avalonia.Controls.DataGrid/Themes/Fluent.xaml" />
+        
+        <!-- TextBox aussehen-->
+        <Style Selector="TextBox.schwarz">
+            <Setter Property="Background" Value="Black" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="BorderBrush" Value="Gray" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="0" />
+            <Setter Property="Padding" Value="6,3" />
+            <Setter Property="HorizontalAlignment" Value="Left" />
+            <Setter Property="VerticalAlignment" Value="Center" />
+            
+            
+        </Style>
+        <!--Button Aussehen-->
+        <Style Selector="Button.schwarz">
+            <Setter Property="Background" Value="#151515" />
+            <Setter Property="Foreground" Value="White" />
+            <Setter Property="BorderBrush" Value="#666666" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="CornerRadius" Value="4" />
+            <Setter Property="MinWidth" Value="120" />
+            <Setter Property="Height" Value="36" />
+            <Setter Property="FontSize" Value="14" />
+            <Setter Property="Padding" Value="12,4" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="VerticalContentAlignment" Value="Center" />
+
+            <Setter Property="Template">
+                <ControlTemplate>
+                    <Border Name="Rahmen"
+                            Background="{TemplateBinding Background}"
+                            BorderBrush="{TemplateBinding BorderBrush}"
+                            BorderThickness="{TemplateBinding BorderThickness}"
+                            CornerRadius="{TemplateBinding CornerRadius}"
+                            Padding="{TemplateBinding Padding}"
+                            BoxShadow="0 2 4 0 #80000000">
+
+                        <ContentPresenter
+                            Name="PART_ContentPresenter"
+                            Content="{TemplateBinding Content}"
+                            ContentTemplate="{TemplateBinding ContentTemplate}"
+                            HorizontalContentAlignment="{TemplateBinding HorizontalContentAlignment}"
+                            VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}" />
+                    </Border>
+                </ControlTemplate>
+            </Setter>
+        </Style>
+
+        <!-- Maus darüber -->
+        <Style Selector="Button.schwarz:pointerover /template/ Border#Rahmen">
+            <Setter Property="Background" Value="#303030" />
+            <Setter Property="BorderBrush" Value="#AAAAAA" />
+        </Style>
+
+        <!-- Tastaturfokus -->
+        <Style Selector="Button.schwarz:focus-visible /template/ Border#Rahmen">
+            <Setter Property="BorderBrush" Value="White" />
+        </Style>
+
+        <!-- Gedrückt -->
+        <Style Selector="Button.schwarz:pressed /template/ Border#Rahmen">
+            <Setter Property="Background" Value="#080808" />
+            <Setter Property="BoxShadow" Value="inset 0 2 4 0 #CC000000" />
+            <Setter Property="RenderTransform">
+                <TranslateTransform Y="1" />
+            </Setter>
+        </Style>
+
+        <!-- Deaktiviert -->
+        <Style Selector="Button.schwarz:disabled">
+            <Setter Property="Opacity" Value="0.4" />
+        </Style>
+    </Application.Styles>
+</Application>

@@ -1,0 +1,205 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="500" d:DesignHeight="680"
+        Width="500"
+        Height="680"
+        SizeToContent="Manual"
+        WindowState="Normal"
+        CanResize="False"
+        WindowStartupLocation="CenterScreen"
+        Background="Black"
+        x:Class="AVA_EquipmentToolv1.Views.NewItem"
+        Title="NewItem">
+    <Grid ShowGridLines="False">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="10" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="40" />
+            <ColumnDefinition Width="60" />
+            <ColumnDefinition Width="200" />
+            <ColumnDefinition Width="60" />
+            <ColumnDefinition Width="40" />
+            <ColumnDefinition Width="*" />
+            <ColumnDefinition Width="10" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="10" />
+            <RowDefinition Height="80" />
+            <RowDefinition Height="10" />
+            <RowDefinition Height="25" />
+            <RowDefinition Height="50" />
+            <RowDefinition Height="165" />
+            <RowDefinition Height="30" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="50" />
+            <RowDefinition Height="32" />
+            <RowDefinition Height="10" />
+        </Grid.RowDefinitions>
+        <!--Header-->
+        <Grid Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="3">
+            <Image Source="../Assets/anlegen.png" Stretch="Fill" />
+        </Grid>
+        <!-- ID feld-->
+        <Grid Grid.Row="3" Grid.Column="4" ShowGridLines="False">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition />
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <TextBlock Grid.Column="0"
+                       Text="ID"
+                       Foreground="White"
+                       TextAlignment="Left"
+                       VerticalAlignment="Center"
+                       HorizontalAlignment="Left" />
+
+            <TextBox Grid.Column="1"
+                     Classes="schwarz"
+                     PlaceholderText="ID eingeben"
+                     Width="100"
+                     Height="26"
+                     MinWidth="0"
+                     MinHeight="0"/>
+        </Grid>
+        <!-- Charakter, Slot, Name, Seltenheit-->
+        <Grid Grid.Row="5"
+              Grid.Column="3"
+              Grid.ColumnSpan="3"
+              ShowGridLines="False">
+
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="120"/>
+                <ColumnDefinition />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="25" />
+                <RowDefinition Height="10" />
+                <RowDefinition Height="25" />
+                <RowDefinition Height="10" />
+                <RowDefinition Height="25" />
+                <RowDefinition Height="10" />
+                <RowDefinition Height="25" />
+                <RowDefinition Height="10" />
+                <RowDefinition Height="25" />
+            </Grid.RowDefinitions>
+
+            <TextBlock Grid.Row="0"
+                       Grid.Column="0"
+                       Text="Charakter"
+                       Foreground="White"
+                       HorizontalAlignment="Left"
+                       VerticalAlignment="Center" />
+
+            <ComboBox Grid.Column="1" Grid.Row="0"
+                      Width="200"
+                      Height="26"
+                      MinWidth="0"
+                      MinHeight="0"
+                      Padding="5,0"
+                      HorizontalAlignment="Left"
+                      VerticalAlignment="Center"
+                      SelectedIndex="0">
+
+                <ComboBoxItem Content="Wechselbalg"/>
+            </ComboBox>
+            
+            <TextBlock Grid.Row="2"
+                       Grid.Column="0"
+                       Text="Slot"
+                       Foreground="White"
+                       HorizontalAlignment="Left"
+                       VerticalAlignment="Center" />
+
+            <ComboBox Grid.Column="1" Grid.Row="2"
+                      Width="200"
+                      Height="26"
+                      MinWidth="0"
+                      MinHeight="0"
+                      Padding="5,0"
+                      HorizontalAlignment="Left"
+                      VerticalAlignment="Center"
+                      SelectedIndex="0">
+
+                <ComboBoxItem Content="Wechselbalg"/>
+            </ComboBox>
+
+            <TextBlock Grid.Row="4"
+                       Grid.Column="0"
+                       Text="Name"
+                       Foreground="White"
+                       HorizontalAlignment="Left"
+                       VerticalAlignment="Center" />
+
+            <TextBox Grid.Row="4" Grid.Column="1"
+                     Classes="schwarz"
+                     PlaceholderText="Name eingeben"
+                     Width="200"
+                     Height="26"
+                     MinWidth="0"
+                     MinHeight="0"/>
+            
+            <TextBlock Grid.Row="6"
+                       Grid.Column="0"
+                       Text="Seltenheit"
+                       Foreground="White"
+                       HorizontalAlignment="Left"
+                       VerticalAlignment="Center" />
+
+            <ComboBox Grid.Column="1" Grid.Row="6"
+                      Width="200"
+                      Height="26"
+                      MinWidth="0"
+                      MinHeight="0"
+                      Padding="5,0"
+                      HorizontalAlignment="Left"
+                      VerticalAlignment="Center"
+                      SelectedIndex="0">
+
+                <ComboBoxItem Content="common"/>
+                <ComboBoxItem Content="uncommon"/>
+                <ComboBoxItem Content="epic"/>
+                <ComboBoxItem Content="legendary"/>
+            </ComboBox>
+            
+            <TextBlock Grid.Row="8"
+                       Grid.Column="0"
+                       Text="Stufe"
+                       Foreground="White"
+                       HorizontalAlignment="Left"
+                       VerticalAlignment="Center" />
+
+            <TextBox Grid.Row="8" Grid.Column="1"
+                     Classes="schwarz"
+                     PlaceholderText="Stufe eingeben"
+                     Width="200"
+                     Height="26"
+                     MinWidth="0"
+                     MinHeight="0" />
+        </Grid>
+            <!-- Beschreibung -->
+            <Grid Grid.Row="7" Grid.Column="2" Grid.ColumnSpan="5">
+                
+                <Border Grid.Column="0" Grid.Row="0" BorderBrush="Gray" BorderThickness="2">
+                    <TextBox PlaceholderText="Beschreibung"/>
+                </Border>
+            </Grid>
+        <Grid Grid.Row="9" Grid.Column="2" Grid.ColumnSpan="5" ShowGridLines="False">
+            
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="120"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="120"/>
+            </Grid.ColumnDefinitions>
+            
+            <Button Grid.Column="0"
+                    Classes="schwarz"
+                    Content="Speichern"/>
+            
+            <Button Grid.Column="2"
+                    Classes="schwarz"
+                    Content="Abbrechen"/>
+            
+        </Grid>
+    </Grid>
+</Window>
